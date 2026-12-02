@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "opennextjs-cloudflare build",
+    "deploy": "opennextjs-cloudflare deploy",
     "start": "next start"
   },
   "dependencies": {
@@ -14,7 +15,7 @@
     "react-dom": "^18.3.1"
   },
   "devDependencies": {
-    "@opennextjs/cloudflare": "latest",
+    "@opennextjs/cloudflare": "^1.20.19",
     "@types/node": "^20",
     "@types/react": "^18",
     "@types/react-dom": "^18",
